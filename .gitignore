@@ -1,0 +1,13 @@
+# Ignore audio files and generated outputs
+/sound/
+/analysis_output/
+/webapp_output/
+*.wav
+__pycache__/
+.pytest_cache/
+.venv/
+env/
+venv/
+/.idea/
+/.vscode/
+*.pyc
